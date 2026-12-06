@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ELORIA | Facial Cleansing Gel</title>
+  <title>ELORIA | Botanical Skincare</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-cream: #faf8f4;
-      --bg-soft: #f2efe9;
-      --green-deep: #1e4637;
-      --green-mid: #2f6650;
-      --green-light: #e5efe9;
-      --gold-accent: #b89b67;
-      --text-dark: #1d2622;
-      --text-muted: #5a6660;
-      --border-subtle: #e5e0d5;
+      --bg-beige: #f3efe6;
+      --bg-card: #f8f5ef;
+      --bg-white: #ffffff;
+      --green-dark: #2c4a3e;
+      --green-btn: #4f6b5d;
+      --green-btn-hover: #3d5549;
+      --text-main: #25302b;
+      --text-muted: #5d6963;
+      --border-line: #e2dcd0;
     }
 
     * {
@@ -32,439 +32,80 @@
 
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: var(--bg-cream);
-      color: var(--text-dark);
+      background-color: var(--bg-beige);
+      color: var(--text-main);
       line-height: 1.65;
     }
 
-    /* Top Announcement Bar */
-    .top-bar {
-      background-color: var(--green-deep);
-      color: #f4f1ea;
-      text-align: center;
-      font-size: 12px;
-      letter-spacing: 1.5px;
-      padding: 8px 16px;
-      text-transform: uppercase;
-    }
-
-    /* Navbar */
     header {
-      background-color: rgba(250, 248, 244, 0.95);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border-subtle);
-      position: sticky;
-      top: 0;
-      z-index: 100;
+      background-color: var(--bg-beige);
+      padding: 28px 20px 20px;
+      text-align: center;
+      border-bottom: 1px solid rgba(44, 74, 62, 0.08);
     }
 
-    .nav {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 16px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .logo {
+    .brand-logo {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 28px;
-      font-weight: 700;
-      letter-spacing: 3px;
-      color: var(--green-deep);
-      text-decoration: none;
-      display: flex;
-      flex-direction: column;
-      line-height: 1;
-    }
-
-    .logo span {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 9px;
-      letter-spacing: 3.5px;
-      color: var(--gold-accent);
-      margin-top: 4px;
+      font-size: 36px;
       font-weight: 600;
+      letter-spacing: 5px;
+      color: var(--green-dark);
+      text-decoration: none;
+      display: inline-block;
     }
 
-    .nav-links {
+    .brand-sub {
+      font-size: 11px;
+      letter-spacing: 4.5px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    nav {
+      margin-top: 18px;
       display: flex;
-      gap: 24px;
+      justify-content: center;
+      gap: 28px;
       flex-wrap: wrap;
     }
 
-    .nav-links a {
+    nav a {
       text-decoration: none;
-      color: var(--text-dark);
-      font-size: 14px;
-      font-weight: 500;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
       transition: color 0.2s;
     }
 
-    .nav-links a:hover {
-      color: var(--green-mid);
+    nav a:hover {
+      color: var(--green-dark);
     }
 
-    /* Hero Section */
-    .hero {
-      max-width: 1120px;
+    .container {
+      max-width: 680px;
       margin: 0 auto;
-      padding: 54px 24px 48px;
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 44px;
-      align-items: center;
+      padding: 0 22px;
+    }
+
+    .hero {
+      padding: 46px 0 34px;
     }
 
     .eyebrow {
       font-size: 12px;
-      letter-spacing: 2.5px;
+      letter-spacing: 3px;
       text-transform: uppercase;
-      color: var(--gold-accent);
+      color: var(--text-muted);
       font-weight: 600;
-      margin-bottom: 12px;
+      margin-bottom: 16px;
       display: block;
     }
 
     h1 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 54px;
-      line-height: 1.12;
-      color: var(--green-deep);
-      font-weight: 600;
-      margin-bottom: 18px;
-    }
-
-    h1 em {
-      font-style: italic;
-      color: var(--green-mid);
-    }
-
-    .hero p {
-      color: var(--text-muted);
-      font-size: 16px;
-      max-width: 480px;
-      margin-bottom: 28px;
-    }
-
-    .btn-primary {
-      display: inline-block;
-      background-color: var(--green-deep);
-      color: #ffffff;
-      text-decoration: none;
-      padding: 14px 30px;
-      border-radius: 999px;
-      font-size: 14px;
-      font-weight: 600;
-      letter-spacing: 0.5px;
-      transition: background-color 0.25s, transform 0.2s;
-    }
-
-    .btn-primary:hover {
-      background-color: var(--green-mid);
-      transform: translateY(-2px);
-    }
-
-    .hero-image-card {
-      background: var(--bg-soft);
-      border-radius: 28px;
-      padding: 18px;
-      border: 1px solid var(--border-subtle);
-      box-shadow: 0 18px 40px rgba(30, 70, 55, 0.08);
-    }
-
-    .hero-image-card img {
-      width: 100%;
-      height: auto;
-      border-radius: 20px;
-      display: block;
-    }
-
-    /* Benefits Strip */
-    .benefits-strip {
-      background-color: var(--bg-soft);
-      border-top: 1px solid var(--border-subtle);
-      border-bottom: 1px solid var(--border-subtle);
-      padding: 24px;
-    }
-
-    .benefits-grid {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 16px;
-      text-align: center;
-    }
-
-    .benefit-item {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--green-deep);
-      padding: 8px 12px;
-    }
-
-    .benefit-item span {
-      color: var(--gold-accent);
-      margin-right: 6px;
-    }
-
-    /* Sections */
-    .section {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 64px 24px;
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 40px;
-    }
-
-    .section-header h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 40px;
-      color: var(--green-deep);
-      font-weight: 600;
-    }
-
-    .section-header h2 em {
-      font-style: italic;
-      color: var(--green-mid);
-    }
-
-    /* Product Showcase */
-    .product-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 28px;
-    }
-
-    .card {
-      background: #ffffff;
-      border: 1px solid var(--border-subtle);
-      border-radius: 22px;
-      overflow: hidden;
-      transition: transform 0.25s, box-shadow 0.25s;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 14px 30px rgba(30, 70, 55, 0.08);
-    }
-
-    .card-img-wrap {
-      background: var(--bg-soft);
-      padding: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .card-img-wrap img {
-      width: 100%;
-      height: 320px;
-      object-fit: contain;
-      border-radius: 14px;
-      display: block;
-    }
-
-    .card-body {
-      padding: 22px 24px 26px;
-    }
-
-    .tag {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      color: var(--gold-accent);
-      font-weight: 600;
-    }
-
-    .card-body h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 26px;
-      color: var(--green-deep);
-      margin: 6px 0 8px;
-    }
-
-    .card-body p {
-      color: var(--text-muted);
-      font-size: 14px;
-    }
-
-    /* Video Section */
-    .video-section {
-      background: var(--bg-soft);
-      border-radius: 28px;
-      padding: 40px 24px;
-      border: 1px solid var(--border-subtle);
-      text-align: center;
-    }
-
-    .video-box {
-      max-width: 680px;
-      margin: 24px auto 0;
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
-      background: #111614;
-    }
-
-    .video-box video {
-      width: 100%;
-      max-height: 440px;
-      display: block;
-    }
-
-    /* Footer */
-    footer {
-      background-color: var(--green-deep);
-      color: #e6e2d8;
-      text-align: center;
-      padding: 36px 20px;
-      margin-top: 40px;
-    }
-
-    footer .footer-brand {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 26px;
-      letter-spacing: 3px;
-      margin-bottom: 8px;
-    }
-
-    footer p {
-      font-size: 13px;
-      color: #c3cfc9;
-    }
-
-    @media (max-width: 820px) {
-      .hero {
-        grid-template-columns: 1fr;
-        padding-top: 34px;
-        text-align: center;
-      }
-      .hero p {
-        margin-left: auto;
-        margin-right: auto;
-      }
-      h1 {
-        font-size: 40px;
-      }
-    }
-  </style>
-</head>
-<body>
-
-  <div class="top-bar">
-    ✦ Gentle care. Balanced skin. ✦
-  </div>
-
-  <header>
-    <div class="nav">
-      <a href="#home" class="logo">
-        ELORIA
-        <span>FACIAL CLEANSER</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#product">Our Product</a>
-        <a href="#results">Results</a>
-        <a href="#video">Routine</a>
-      </nav>
-    </div>
-  </header>
-
-  <section class="hero" id="home">
-    <div>
-      <span class="eyebrow">Cleanse · Refresh · Balance</span>
-      <h1>Botanical Freshness is <em>Ritual</em></h1>
-      <p>
-        Eloria Oil Control Facial Cleansing Gel is crafted to remove excess oil, dirt, and impurities while maintaining your skin's natural moisture balance.
-      </p>
-      <a href="#product" class="btn-primary">Discover the product →</a>
-    </div>
-    <div class="hero-image-card">
-      <img src="IMG-20261207-WA0004.jpg" alt="Eloria Oil Control Facial Cleansing Gel">
-    </div>
-  </section>
-
-  <div class="benefits-strip">
-    <div class="benefits-grid">
-      <div class="benefit-item"><span>✦</span> Removes excess oil</div>
-      <div class="benefit-item"><span>✦</span> Cleanses impurities</div>
-      <div class="benefit-item"><span>✦</span> Keeps skin fresh &amp; balanced</div>
-      <div class="benefit-item"><span>✦</span> Gentle on acne-prone skin</div>
-    </div>
-  </div>
-
-  <section class="section" id="product">
-    <div class="section-header">
-      <span class="eyebrow">Best Seller</span>
-      <h2>Essentials for <em>clear skin</em></h2>
-    </div>
-
-    <div class="product-grid" id="results">
-      <div class="card">
-        <div class="card-img-wrap">
-          <img src="IMG-20261207-WA0004.jpg" alt="Eloria Facial Cleansing Gel 100 ml">
-        </div>
-        <div class="card-body">
-          <span class="tag">Oil Control · 100 ml</span>
-          <h3>Eloria Cleansing Gel</h3>
-          <p>Cleanse. Refresh. Balance. A daily facial cleansing gel formulated for oily and acne-prone skin.</p>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img-wrap">
-          <img src="IMG-20261207-WA0006.jpg" alt="Clean Skin Confident You">
-        </div>
-        <div class="card-body">
-          <span class="tag">Daily Care</span>
-          <h3>Clean Skin, Confident You</h3>
-          <p>Deeply purifies pores without stripping away essential hydration, leaving skin calm and refreshed.</p>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img-wrap">
-          <img src="IMG-20261207-WA0000.jpg" alt="Eloria Before and After Results">
-        </div>
-        <div class="card-body">
-          <span class="tag">Visible Clarity</span>
-          <h3>Before &amp; After Care</h3>
-          <p>Helps visibly reduce breakouts and surface shine with consistent morning and evening cleansing.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="video">
-    <div class="video-section">
-      <span class="eyebrow">In Action</span>
-      <div class="section-header" style="margin-bottom: 10px;">
-        <h2>Eloria <em>Cleansing Routine</em></h2>
-      </div>
-      <div class="video-box">
-        <video controls preload="metadata" poster="IMG-20261207-WA0006.jpg">
-          <source src="VID-20261207-WA0002.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="footer-brand">ELORIA</div>
-    <p>Eloria Facial Cleanser · Cleanse · Refresh · Balance</p>
-    <p style="margin-top: 6px; opacity: 0.8;">A student pharmacy project.</p>
-  </footer>
-
-</body>
-  </html>
+      font-size: 56px;
+      line-height: 1.06;
+      font-weight: 500;
