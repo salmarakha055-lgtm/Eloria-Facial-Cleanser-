@@ -7,55 +7,81 @@
   <style>
     body {
       font-family: Tahoma, Arial, sans-serif;
-      background-color: #f4f9f8;
-      color: #2c3e50;
+      background-color: #f3f8f6;
+      color: #24342e;
       text-align: center;
-      padding: 40px 20px;
+      padding: 35px 18px;
       margin: 0;
     }
     .card {
       background: #ffffff;
-      max-width: 560px;
+      max-width: 650px;
       margin: auto;
       padding: 30px;
-      border-radius: 16px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      border-radius: 18px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
     }
-    h1 { color: #1b6b63; margin-bottom: 10px; }
-    p { line-height: 1.7; font-size: 16px; }
+    h1 {
+      color: #1b6b63;
+      margin-bottom: 10px;
+      font-size: 28px;
+    }
+    p {
+      line-height: 1.75;
+      font-size: 16px;
+      margin-bottom: 22px;
+    }
     .gallery {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-      gap: 12px;
-      margin: 20px 0;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
     }
     .gallery img {
       width: 100%;
-      height: 160px;
+      height: 210px;
       object-fit: cover;
-      border-radius: 10px;
+      border-radius: 12px;
+      border: 1px solid #e3ece8;
+    }
+    .video-box {
+      margin: 20px 0 24px;
+    }
+    .video-box video {
+      width: 100%;
+      max-height: 360px;
+      border-radius: 12px;
+      background: #000000;
     }
     .btn {
       display: inline-block;
-      margin-top: 15px;
-      padding: 12px 28px;
+      margin-top: 8px;
+      padding: 12px 30px;
       background-color: #1b6b63;
-      color: white;
+      color: #ffffff;
       text-decoration: none;
-      border-radius: 8px;
+      border-radius: 10px;
       font-weight: bold;
+      font-size: 15px;
     }
   </style>
 </head>
 <body>
   <div class="card">
     <h1>Eloria Facial Cleanser</h1>
-    <p>غسول لطيف وفعّال لتنظيف البشرة بعمق والحفاظ على نضارتها وترطيبها الطبيعي.</p>
+    <p>غسول لطيف وفعّال لتنظيف البشرة بعمق، التحكم في الدهون، والحفاظ على نضارتها وترطيبها الطبيعي.</p>
 
     <div class="gallery">
-      <img src="IMG-20261207-WA0001.jpg" alt="Eloria Facial Cleanser 1">
-      <img src="IMG-20261207-WA0002.jpg" alt="Eloria Facial Cleanser 2">
-      <img src="IMG-20261207-WA0003.jpg" alt="Eloria Facial Cleanser 3">
+      <img src="IMG-20261207-WA0004.jpg" alt="Eloria Oil Control Facial Cleansing Gel">
+      <img src="IMG-20261207-WA0006.jpg" alt="Eloria Clean Skin">
+      <img src="IMG-20261207-WA0000.jpg" alt="Eloria Before and After">
+    </div>
+
+    <div class="video-box">
+      <video controls preload="metadata">
+        <source src="VID-20261207-WA0002.mp4" type="video/mp4">
+        المتصفح لا يدعم تشغيل الفيديو.
+      </video>
     </div>
 
     <a href="#" class="btn">اكتشف المنتج</a>
