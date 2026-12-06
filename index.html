@@ -4,108 +4,337 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ELORIA | Botanical Skincare</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg-beige: #f3efe6;
-      --bg-card: #f8f5ef;
-      --bg-white: #ffffff;
-      --green-dark: #2c4a3e;
-      --green-btn: #4f6b5d;
-      --green-btn-hover: #3d5549;
-      --text-main: #25302b;
-      --text-muted: #5d6963;
-      --border-line: #e2dcd0;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: var(--bg-beige);
-      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f3efe6;
+      color: #25302b;
       line-height: 1.65;
     }
-
     header {
-      background-color: var(--bg-beige);
+      background-color: #f3efe6;
       padding: 28px 20px 20px;
       text-align: center;
-      border-bottom: 1px solid rgba(44, 74, 62, 0.08);
+      border-bottom: 1px solid rgba(44, 74, 62, 0.1);
     }
-
     .brand-logo {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: Georgia, "Times New Roman", serif;
       font-size: 36px;
       font-weight: 600;
       letter-spacing: 5px;
-      color: var(--green-dark);
+      color: #2c4a3e;
       text-decoration: none;
       display: inline-block;
     }
-
     .brand-sub {
       font-size: 11px;
       letter-spacing: 4.5px;
-      color: var(--text-muted);
+      color: #5d6963;
       text-transform: uppercase;
       margin-top: 4px;
     }
-
     nav {
       margin-top: 18px;
       display: flex;
       justify-content: center;
-      gap: 28px;
+      gap: 24px;
       flex-wrap: wrap;
     }
-
     nav a {
       text-decoration: none;
-      color: var(--text-muted);
+      color: #5d6963;
       font-size: 12px;
       font-weight: 600;
       letter-spacing: 2px;
       text-transform: uppercase;
-      transition: color 0.2s;
     }
-
-    nav a:hover {
-      color: var(--green-dark);
-    }
-
     .container {
       max-width: 680px;
       margin: 0 auto;
       padding: 0 22px;
     }
-
-    .hero {
-      padding: 46px 0 34px;
-    }
-
+    .hero { padding: 42px 0 30px; }
     .eyebrow {
       font-size: 12px;
       letter-spacing: 3px;
       text-transform: uppercase;
-      color: var(--text-muted);
+      color: #5d6963;
       font-weight: 600;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       display: block;
     }
-
     h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 56px;
-      line-height: 1.06;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 46px;
+      line-height: 1.1;
       font-weight: 500;
+      color: #2c4a3e;
+      margin-bottom: 20px;
+    }
+    .lead {
+      font-size: 16px;
+      color: #5d6963;
+      line-height: 1.7;
+      margin-bottom: 26px;
+    }
+    .btn-green {
+      display: inline-block;
+      background-color: #4f6b5d;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 15px 30px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .media-block { margin: 32px 0 10px; }
+    .main-banner {
+      width: 100%;
+      height: auto;
+      max-height: 440px;
+      object-fit: contain;
+      background-color: #f8f5ef;
+      border-radius: 14px;
+      display: block;
+      margin: 0 auto;
+      padding: 10px;
+      border: 1px solid #e2dcd0;
+    }
+    .section-block { padding: 46px 0; }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 38px;
+      line-height: 1.15;
+      font-weight: 500;
+      color: #2c4a3e;
+      margin-bottom: 18px;
+    }
+    .price {
+      font-size: 24px;
+      font-weight: 700;
+      color: #2c4a3e;
+      margin: 20px 0 22px;
+    }
+    .ritual-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .ritual-card {
+      background-color: #f8f5ef;
+      border: 1px solid #e2dcd0;
+      padding: 28px 22px;
+      text-align: center;
+    }
+    .ritual-card h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 26px;
+      font-weight: 500;
+      color: #2c4a3e;
+      margin-bottom: 10px;
+    }
+    .ritual-card p {
+      color: #5d6963;
+      font-size: 15px;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+    .steps-list {
+      margin-top: 22px;
+      border-top: 1px solid #e2dcd0;
+    }
+    .step-row {
+      padding: 20px 0;
+      border-bottom: 1px solid #e2dcd0;
+    }
+    .step-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: #2c4a3e;
+      margin-bottom: 6px;
+    }
+    .step-desc {
+      font-size: 15px;
+      color: #5d6963;
+    }
+    .caution-note {
+      font-size: 13px;
+      color: #5d6963;
+      margin-top: 18px;
+      line-height: 1.6;
+    }
+    .two-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 26px 0 34px;
+    }
+    .two-photos img {
+      width: 100%;
+      height: 240px;
+      object-fit: contain;
+      background-color: #f8f5ef;
+      border: 1px solid #e2dcd0;
+      border-radius: 10px;
+      padding: 6px;
+      display: block;
+    }
+    .choose-box {
+      text-align: center;
+      padding: 16px 0 24px;
+    }
+    .order-note {
+      margin-top: 12px;
+      color: #5d6963;
+      font-size: 15px;
+    }
+    footer {
+      background-color: #2c4a3e;
+      color: #f3efe6;
+      text-align: center;
+      padding: 42px 20px;
+      margin-top: 20px;
+    }
+    footer .footer-logo {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 32px;
+      letter-spacing: 5px;
+      margin-bottom: 8px;
+    }
+    footer .footer-sub {
+      font-size: 11px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #c8d4ce;
+      margin-bottom: 14px;
+    }
+    footer .tagline {
+      font-size: 15px;
+      color: #e6ebe8;
+      margin-bottom: 16px;
+    }
+    footer .copyright {
+      font-size: 12px;
+      color: #b7c4be;
+    }
+    @media (max-width: 560px) {
+      .two-photos { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" class="brand-logo">ELORIA</a>
+    <div class="brand-sub">BOTANICAL SKINCARE</div>
+    <nav>
+      <a href="#product">PRODUCT</a>
+      <a href="#benefits">BENEFITS</a>
+      <a href="#how-to-use">HOW TO USE</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">MEET YOUR NEW DAILY ESSENTIAL</span>
+      <h1>Fresh skin.<br>Fresh confidence.</h1>
+      <p class="lead">
+        Discover ELORIA Oil Control Facial Cleansing Gel, a daily cleansing step designed for a fresh and clean skin feel.
+      </p>
+      <a href="#product" class="btn-green">DISCOVER ELORIA</a>
+
+      <div class="media-block">
+        <img src="IMG-20261207-WA0004.jpg" alt="ELORIA Oil Control Facial Cleansing Gel" class="main-banner">
+      </div>
+    </section>
+
+    <section class="section-block" id="product">
+      <span class="eyebrow">THE PRODUCT</span>
+      <h2>Oil Control Facial<br>Cleansing Gel</h2>
+      <p class="lead" style="margin-bottom: 12px;">
+        Your daily skincare routine starts with a gentle cleansing step. ELORIA helps remove everyday dirt and excess surface oil, leaving your skin feeling clean and refreshed.
+      </p>
+      <div class="price">350 EGP</div>
+      <a href="#choose" class="btn-green">ORDER NOW</a>
+
+      <div class="media-block">
+        <img src="IMG-20261207-WA0006.jpg" alt="ELORIA Clean Skin Confident You" class="main-banner">
+      </div>
+    </section>
+
+    <section class="section-block" id="benefits">
+      <span class="eyebrow">WHY ELORIA?</span>
+      <h2>Your Daily Skin Ritual</h2>
+
+      <div class="ritual-cards">
+        <div class="ritual-card">
+          <h3>Oil Control</h3>
+          <p>Designed for skin that needs help managing excess surface oil.</p>
+        </div>
+        <div class="ritual-card">
+          <h3>Daily Cleansing</h3>
+          <p>Helps wash away dirt and everyday impurities.</p>
+        </div>
+        <div class="ritual-card">
+          <h3>Fresh Feeling</h3>
+          <p>Leaves your skin feeling clean and refreshed after washing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="how-to-use">
+      <span class="eyebrow">YOUR ROUTINE</span>
+      <h2>How To Use</h2>
+
+      <div class="steps-list">
+        <div class="step-row">
+          <div class="step-title">01 — Wet Your Face</div>
+          <div class="step-desc">Start with clean, lukewarm water.</div>
+        </div>
+        <div class="step-row">
+          <div class="step-title">02 — Apply The Gel</div>
+          <div class="step-desc">Use an appropriate amount and gently massage over your face, avoiding the eyes.</div>
+        </div>
+        <div class="step-row">
+          <div class="step-title">03 — Rinse</div>
+          <div class="step-desc">Rinse thoroughly with water and pat your face dry.</div>
+        </div>
+        <div class="step-row">
+          <div class="step-title">04 — Moisturize</div>
+          <div class="step-desc">Follow with a moisturizer suitable for your skin.</div>
+        </div>
+      </div>
+
+      <p class="caution-note">
+        Follow the instructions on the product packaging. Stop use if irritation occurs.
+      </p>
+
+      <div class="two-photos">
+        <img src="IMG-20261207-WA0006.jpg" alt="ELORIA Cleansing Routine">
+        <img src="IMG-20261207-WA0000.jpg" alt="ELORIA Before and After">
+      </div>
+
+      <div class="choose-box" id="choose">
+        <span class="eyebrow">YOUR SKINCARE JOURNEY STARTS HERE</span>
+        <h2>Choose ELORIA</h2>
+        <p class="lead" style="margin-bottom: 6px;">
+          Make cleansing a simple part of your everyday routine.
+        </p>
+        <p class="order-note">Contact us to place your order.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-logo">ELORIA</div>
+    <div class="footer-sub">BOTANICAL SKINCARE</div>
+    <p class="tagline">Cleanse. Refresh. Repeat.</p>
+    <p class="copyright">© 2026 ELORIA. All rights reserved.</p>
+  </footer>
+
+</body>
+  </html>
