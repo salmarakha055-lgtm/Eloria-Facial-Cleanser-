@@ -10,22 +10,34 @@
       background-color: #f4f9f8;
       color: #2c3e50;
       text-align: center;
-      padding: 50px 20px;
+      padding: 40px 20px;
       margin: 0;
     }
     .card {
       background: #ffffff;
-      max-width: 500px;
+      max-width: 560px;
       margin: auto;
-      padding: 35px;
+      padding: 30px;
       border-radius: 16px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.08);
     }
     h1 { color: #1b6b63; margin-bottom: 10px; }
     p { line-height: 1.7; font-size: 16px; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+    .gallery img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
     .btn {
       display: inline-block;
-      margin-top: 20px;
+      margin-top: 15px;
       padding: 12px 28px;
       background-color: #1b6b63;
       color: white;
@@ -39,6 +51,13 @@
   <div class="card">
     <h1>Eloria Facial Cleanser</h1>
     <p>غسول لطيف وفعّال لتنظيف البشرة بعمق والحفاظ على نضارتها وترطيبها الطبيعي.</p>
+
+    <div class="gallery">
+      <img src="IMG-20261207-WA0001.jpg" alt="Eloria Facial Cleanser 1">
+      <img src="IMG-20261207-WA0002.jpg" alt="Eloria Facial Cleanser 2">
+      <img src="IMG-20261207-WA0003.jpg" alt="Eloria Facial Cleanser 3">
+    </div>
+
     <a href="#" class="btn">اكتشف المنتج</a>
   </div>
 </body>
